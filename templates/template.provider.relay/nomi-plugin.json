@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 1,
+  "id": "my-relay",
+  "kind": "model-provider",
+  "version": "1.0.0",
+  "name": "My Relay",
+  "description": "Example declarative model-provider plugin template.",
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://relay.example.com",
+  "locales": {
+    "zh": {
+      "name": "我的中转平台",
+      "description": "示例声明式模型供应商插件模板。",
+      "hint": "relay.example.com · 填写你的 API Key 后获取模型"
+    },
+    "en": {
+      "name": "My Relay",
+      "description": "Example declarative model-provider plugin template.",
+      "hint": "relay.example.com · Enter your API key and fetch models"
+    }
+  },
+  "icon": {
+    "file": "icon.svg",
+    "mono": true
+  },
+  "provider": {
+    "protocol": "openai-chat",
+    "baseURL": "https://api.relay.example.com/v1",
+    "urls": {
+      "chat": "https://api.relay.example.com/v1"
+    },
+    "requiresApiKey": true,
+    "modelsEndpoint": true,
+    "apiKeyUrl": "https://relay.example.com/keys",
+    "docsUrl": "https://docs.relay.example.com",
+    "keywords": ["relay", "example"],
+    "defaultModel": "",
+    "models": [],
+    "hosts": ["api.relay.example.com"]
+  }
+}
