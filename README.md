@@ -49,3 +49,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for security rules and full specs.
 | [`nomi-agents/nomi-characters`](https://github.com/nomi-agents/nomi-characters) | Desktop character plugins & templates |
 | [`nomi-agents/nomi-themes`](https://github.com/nomi-agents/nomi-themes) | Workbench themes, visual suites & starter templates |
 | [`nomi-agents/nomi-plugins`](https://github.com/nomi-agents/nomi-plugins) | Declarative model-provider plugins & starter template (this repo) |
+| [`nomi-agents/nomi-workbench`](https://github.com/nomi-agents/nomi-workbench) | Workbench extensions (Spatial Canvas, Artifact Library, …) |
